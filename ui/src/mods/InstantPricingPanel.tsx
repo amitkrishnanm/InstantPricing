@@ -163,7 +163,7 @@ const PriceSlider: React.FC<PriceSliderProps> = ({
                     )}
                 </div>
                 <span className={`${styles.sliderValue} ${clamped === 0 ? styles.sliderValueFree : ""}`}>
-                    {clamped === 0 ? freeLabel : `₡${clamped}`}
+                    {clamped === 0 ? freeLabel : `$${clamped}`}
                 </span>
             </div>
             <div className={styles.sliderTrackRow}>
@@ -271,7 +271,7 @@ export const InstantPricingPanel: React.FC<InstantPricingPanelProps> = ({ onClos
     const autoApplyNew = state.autoApplyNew ?? true;
     const includeOtherParking = state.includeOtherParking ?? false;
 
-    const freeText = t("Free", "Free (₡0)");
+    const freeText = t("Free", "Free ($0)");
 
     const transitPresets = [0, 5, 10, 15, 20, 30];
 
@@ -292,11 +292,11 @@ export const InstantPricingPanel: React.FC<InstantPricingPanelProps> = ({ onClos
             return { text: "0", mixed: false };
 
         if (summary.min === summary.max) {
-            const valStr = summary.min === 0 ? t("ShortFree", "Free") : `₡${summary.min}`;
+            const valStr = summary.min === 0 ? t("ShortFree", "Free") : `$${summary.min}`;
             return { text: `${summary.count} · ${valStr}`, mixed: false };
         }
 
-        return { text: `${summary.count} · ₡${summary.min}–₡${summary.max}`, mixed: true };
+        return { text: `${summary.count} · $${summary.min}–$${summary.max}`, mixed: true };
     };
 
     const carSummary = formatSummary(report.carParkingSummary);
@@ -369,7 +369,7 @@ export const InstantPricingPanel: React.FC<InstantPricingPanelProps> = ({ onClos
                                             className={styles.presetBtn}
                                             onClick={() => trigger("instantPricing", "setAllTransitPrices", p)}
                                         >
-                                            {p === 0 ? t("Preset.Free", "Free") : `₡${p}`}
+                                            {p === 0 ? t("Preset.Free", "Free") : `$${p}`}
                                         </button>
                                     ))}
                                 </div>
@@ -529,14 +529,14 @@ export const InstantPricingPanel: React.FC<InstantPricingPanelProps> = ({ onClos
                                     mixed={parkSummary.mixed}
                                     value={state.parkAdmission ?? 10}
                                     range={report.parkAdmissionRange}
-                                    freeLabel={t("FreeEntry", "Free Entry (₡0)")}
+                                    freeLabel={t("FreeEntry", "Free Entry ($0)")}
                                     onChange={(val) => trigger("instantPricing", "setPrice", "parkAdmission", val)}
                                 />
 
                                 <span className={styles.noteText}>
                                     {t(
                                         "Note.ParkTier",
-                                        "Setting ₡0 enables Free Entry (once unlocked). Higher values are automatically capped by each park's tier limit."
+                                        "Setting $0 enables Free Entry (once unlocked). Higher values are automatically capped by each park's tier limit."
                                     )}
                                 </span>
                             </div>
