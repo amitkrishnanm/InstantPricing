@@ -1,11 +1,12 @@
 # Instant Pricing
 
+[![Paradox Mods](https://img.shields.io/badge/Paradox%20Mods-171165-blue.svg)](https://mods.paradoxplaza.com/mods/171165/Windows)
 [![Cities: Skylines II](https://img.shields.io/badge/Cities:%20Skylines%20II-Mod-orange.svg)](https://www.paradoxinteractive.com/games/cities-skylines-ii)
-[![Version](https://img.shields.io/badge/Version-1.0.0-green.svg)](https://github.com/amitkrishnanm/InstantPricing)
+[![Version](https://img.shields.io/badge/Version-1.0.0-green.svg)](https://mods.paradoxplaza.com/mods/171165/Windows)
 [![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-red.svg)](LICENSE.md)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-kl09joker-yellow.svg)](https://buymeacoffee.com/kl09joker)
 
-**[GitHub Repository](https://github.com/amitkrishnanm/InstantPricing)** · **[Buy Me a Coffee](https://buymeacoffee.com/kl09joker)**
+**[Available on Paradox Mods](https://mods.paradoxplaza.com/mods/171165/Windows)** · **[Paradox Forum Discussion](https://forum.paradoxplaza.com/forum/threads/instant-pricing.1954299/)** · **[GitHub Repository](https://github.com/amitkrishnanm/InstantPricing)** · **[Buy Me a Coffee](https://buymeacoffee.com/kl09joker)**
 
 **Instant Pricing** lets you view and change all citywide fees and ticket prices instantly from one floating panel (and **Options → Mod Settings → Instant Pricing**) — with live updates as you drag any slider and optional automation for newly built infrastructure.
 
